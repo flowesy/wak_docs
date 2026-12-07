@@ -1,0 +1,391 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 全局样式与 Infima 主题变量覆盖。改主题色只需调整下列 --ifm-color-primary 系列。 */
+:root {
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- 侧边栏顶部引导卡 ---------- */
+.sidebar-intro {
+  margin: 0 0 12px;
+  padding: 14px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(46, 133, 85, 0.12), rgba(37, 194, 160, 0.04));
+}
+
+.sidebar-intro__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-intro__logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.sidebar-intro__title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sidebar-intro__meta {
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.sidebar-intro__desc {
+  margin: 10px 0 12px;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.sidebar-intro__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sidebar-intro__links a {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-size: 0.72rem;
+  text-decoration: none;
+}
+
+.sidebar-intro__links a:hover {
+  background: var(--ifm-color-primary-dark);
+  color: #fff;
+  text-decoration: none;
+}
+
+[data-theme='dark'] .sidebar-intro {
+  background: linear-gradient(135deg, rgba(37, 194, 160, 0.16), rgba(37, 194, 160, 0.03));
+}
+
+/* ---------- 项目概念页 ---------- */
+.doc-hero {
+  padding: 1rem 0 0.5rem;
+  text-align: center;
+}
+
+.doc-hero__logo {
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.doc-hero__title {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 2.6rem;
+  line-height: 1.2;
+}
+
+.doc-hero__tagline {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.doc-hero__desc {
+  max-width: 640px;
+  margin: 0.6rem auto 1.1rem;
+  font-size: 0.92rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.doc-hero__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 1.2rem;
+}
+
+.doc-badge {
+  padding: 3px 10px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 999px;
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.72rem;
+}
+
+.doc-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.doc-btn {
+  padding: 0.55rem 1.35rem;
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 999px;
+  color: var(--ifm-color-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.doc-btn:hover {
+  background: var(--ifm-color-primary);
+  color: #fff;
+  text-decoration: none;
+}
+
+.doc-btn--primary {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+
+.doc-btn--primary:hover {
+  background: var(--ifm-color-primary-dark);
+  color: #fff;
+}
+
+/* 截图成对分组：组内紧凑、组间留白，降低连续扫读的疲劳 */
+.shot-pairs {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  max-width: 720px;
+  margin: 2rem auto 2.25rem;
+}
+
+.shot-pair {
+  padding: 16px 16px 12px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 16px;
+  background: var(--ifm-color-emphasis-100);
+}
+
+html[data-theme='dark'] .shot-pair {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.shot-pair__label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ifm-color-emphasis-700);
+  text-align: left;
+}
+
+.shot-pair__label::before {
+  content: '';
+  width: 3px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--ifm-color-primary);
+}
+
+.shot-pair__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.shot-card {
+  margin: 0;
+}
+
+.shot-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 720 / 1507;
+  object-fit: cover;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 10px;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.shot-card figcaption {
+  margin-top: 0.45rem;
+  text-align: center;
+  font-size: 0.74rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.next-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 1.25rem 0;
+}
+
+.next-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.next-card:hover {
+  border-color: var(--ifm-color-primary);
+  background: var(--ifm-color-emphasis-100);
+  color: inherit;
+  text-decoration: none;
+}
+
+.next-card strong {
+  font-size: 0.95rem;
+}
+
+.next-card span {
+  font-size: 0.78rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.doc-license {
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+@media (max-width: 768px) {
+  .shot-pairs {
+    gap: 24px;
+  }
+
+  .shot-pair {
+    padding: 12px 12px 8px;
+    border-radius: 14px;
+  }
+
+  .shot-pair__grid {
+    gap: 12px;
+  }
+
+  .next-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .shot-pair__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-hero__title {
+    font-size: 2.1rem;
+  }
+}
+
+/* ---------- 居中：默认不干预，逐条授权 ----------
+   默认遵循 Markdown 原生排版，标题、段落、图片、表格一律左对齐。
+   只有被明确指定的区块才在这里登记居中规则，并注明来源。
+   新条目必须先确认作用域唯一，不得写成整类元素选择器。 */
+
+/* 授权项 1：首页「技术栈」（2026-12-07 指定）
+   仅命中该标题及其紧随的表格，不影响其他页面的任何表格。 */
+.markdown h2#技术栈 {
+  text-align: center;
+}
+
+.markdown h2#技术栈 + table {
+  display: table;
+  width: auto;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.markdown h2#技术栈 + table th,
+.markdown h2#技术栈 + table td {
+  text-align: center;
+}
+
+/* 通用工具类：在 md 中显式包裹短内容时才生效 */
+.doc-center {
+  text-align: center;
+}
+
+/* ---------- 侧边栏交互优化 ---------- */
+.theme-doc-sidebar-container {
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+}
+
+.menu__link,
+.menu__list-item-collapsible {
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.menu__link--sublist-caret::after {
+  transition: transform 200ms ease;
+}
+
+/* 折叠高度动画：缩短时长并改用缓出曲线，减少一次性重排的顿挫感 */
+.menu__list {
+  transition-duration: 180ms !important;
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1) !important;
+}
+
+/* 文档切换时内容淡入：只做透明度，避免整页位移带来的合成开销 */
+@keyframes doc-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.theme-doc-markdown {
+  animation: doc-enter 200ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-doc-markdown {
+    animation: none;
+  }
+
+  .menu__list {
+    transition-duration: 1ms !important;
+  }
+}
