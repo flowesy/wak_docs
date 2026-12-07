@@ -30,10 +30,11 @@ const sidebars = {
         // 2. 许可协议 / 免责声明（移到第二位置）
         {type: 'doc', id: 'UserGS', label: '许可协议 / 免责声明'},
 
-        // 3. 安装部署（免费版三篇已移除，只保留 Pro 版流程）
+        // 3. 安装部署
         {
             type: 'category',
             label: '安装部署',
+            link: {type: 'doc', id: 'install/index'},
             items: [
                 {type: 'doc', id: 'install/Pro-WAKAPI', label: '1、安装 WAK 后台'},
                 {type: 'doc', id: 'install/Pro-WAKApp', label: '2、打包安卓App'},
@@ -41,15 +42,16 @@ const sidebars = {
             ],
         },
 
-        // 4. 配置说明（新增腾讯云配置）
+        // 4. 配置说明
         {
             type: 'category',
             label: '配置说明',
+            link: {type: 'doc', id: 'config/index'},
             items: [
                 {type: 'doc', id: 'config/config-debug', label: '验证码登录'},
                 {type: 'doc', id: 'config/config-port', label: '启动端口'},
-                {type: 'doc', id: 'config/config-db', label: '数据库配置'},  
-                {type: 'doc', id: 'example/cos', label: '腾讯云配置EdgeOne'},
+                {type: 'doc', id: 'config/config-db', label: '数据库配置'},
+                {type: 'doc', id: 'config/cos', label: '腾讯云配置EdgeOne'},
             ],
         },
 
@@ -57,6 +59,7 @@ const sidebars = {
         {
             type: 'category',
             label: '功能介绍',
+            link: {type: 'doc', id: 'feature/index'},
             items: [
                 {type: 'doc', id: 'feature/product', label: '产品特色'},
                 {type: 'doc', id: 'feature/intr', label: '实图介绍'},
@@ -64,10 +67,11 @@ const sidebars = {
             ],
         },
 
-        // 6. 高级功能（消息推送配置已移除）
+        // 6. 高级功能
         {
             type: 'category',
             label: '高级功能',
+            link: {type: 'doc', id: 'advanced/index'},
             items: [
                 {type: 'doc', id: 'advanced/api', label: 'API 命令表'},
                 {type: 'doc', id: 'advanced/icon', label: '图标跳转配置教程'},
@@ -79,6 +83,7 @@ const sidebars = {
         {
             type: 'category',
             label: '常见问题',
+            link: {type: 'doc', id: 'question/index'},
             items: [
                 {type: 'doc', id: 'question/reset-password', label: '忘记管理员密码怎么办？'},
                 {type: 'doc', id: 'question/start-fail', label: '启动失败 / 无法访问怎么办？'},
@@ -88,10 +93,11 @@ const sidebars = {
             ],
         },
 
-        // 8. 更新日志
+        // 8. 更新日志（点分类标题进入 /changelog/ 卡片索引页）
         {
             type: 'category',
             label: '更新日志',
+            link: {type: 'doc', id: 'changelog/index'},
             items: [
                 {type: 'doc', id: 'changelog/app', label: 'APP'},
                 {type: 'doc', id: 'changelog/pro', label: '后台API'},
