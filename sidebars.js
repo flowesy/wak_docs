@@ -9,7 +9,7 @@ const sidebarIntro = `
     <img class="sidebar-intro__logo" src="/img/icon.png" alt="WAK Docs" />
     <div>
       <div class="sidebar-intro__title">WAK Docs</div>
-      <div class="sidebar-intro__meta">我爱看搭建文档</div>
+      <div class="sidebar-intro__meta">我爱看搭建文档#</div>
     </div>
   </div>
   <p class="sidebar-intro__desc">从项目概念到部署配置，按顺序阅读即可完成搭建。</p>
