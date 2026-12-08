@@ -105,4 +105,33 @@ hide_title: true
   <a className="next-card" href="/question/start-fail/"><strong>常见问题</strong><span>启动失败、域名与上传排查</span></a>
 </div>
 
+<section className="doc-thanks">
+  <div className="doc-thanks__lead">
+    <p className="doc-thanks__eyebrow">Acknowledgements</p>
+    <h2 className="doc-thanks__title">鸣谢</h2>
+    <p className="doc-thanks__desc"> 七北大王、02、Rise、森云、😄
+   <br/>（不区分前后，按字母前后排序）</p>
+  </div>
+  <div className="doc-thanks__cards">
+    <article className="doc-thanks__card">
+      <p className="doc-thanks__index">01</p>
+      <p className="doc-thanks__name">项目维护</p>
+      <p className="doc-thanks__role">七北大王、Rise</p>
+      <span className="doc-thanks__tag">核心贡献</span>
+    </article>
+    <article className="doc-thanks__card">
+      <p className="doc-thanks__index">02</p>
+      <p className="doc-thanks__name">社区反馈</p>
+      <p className="doc-thanks__role">😄</p>
+      <span className="doc-thanks__tag">共建支持</span>
+    </article>
+    <article className="doc-thanks__card">
+      <p className="doc-thanks__index">03</p>
+      <p className="doc-thanks__name">UI美化</p>
+      <p className="doc-thanks__role">02、森云</p>
+      <span className="doc-thanks__tag">技术基石</span>
+    </article>
+  </div>
+</section>
+
 <p className="doc-license">MIT License © 2026 我爱看</p>

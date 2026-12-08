@@ -9,11 +9,11 @@ slug: /changelog
 <div className="next-grid next-grid--two">
   <a className="next-card" href="/changelog/app/">
     <strong>APP 更新日志</strong>
-    <span>客户端版本记录 · 当前 1.9.6 · 2026-12-07</span>
+    <span>客户端版本记录 · 当前 2.0.0 · 2026-12-08</span>
   </a>
   <a className="next-card" href="/changelog/pro/">
     <strong>后台 API 更新日志</strong>
-    <span>服务端版本记录 · 当前 1.0.73 · 2026-12-07</span>
+    <span>服务端版本记录 · 当前 1.0.77 · 2026-12-08</span>
   </a>
 </div>
 
